@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="checkout-form">
+            <h1 class="form-title">Checkout</h1>
+            
+            <!-- Customer Information -->
+            <section class="form-section">
+                <h2 class="section-title">Customer Information</h2>
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" name="address" placeholder="123 Main Street" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="New York" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="zipCode">ZIP Code</label>
+                        <input type="text" id="zipCode" name="zipCode" placeholder="10001" required>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Selection -->
+            <section class="form-section">
+                <h2 class="section-title">Select Plan</h2>
+                <div class="pricing-cards">
+                    <label class="pricing-card">
+                        <input type="radio" name="plan" value="basic" checked>
+                        <div class="card-content">
+                            <h3 class="plan-name">Basic</h3>
+                            <p class="plan-price">$29<span>/month</span></p>
+                            <ul class="plan-features">
+                                <li>5 Projects</li>
+                                <li>10GB Storage</li>
+                                <li>Email Support</li>
+                            </ul>
+                        </div>
+                    </label>
+                    <label class="pricing-card">
+                        <input type="radio" name="plan" value="pro">
+                        <div class="card-content">
+                            <h3 class="plan-name">Pro</h3>
+                            <p class="plan-price">$59<span>/month</span></p>
+                            <ul class="plan-features">
+                                <li>20 Projects</li>
+                                <li>50GB Storage</li>
+                                <li>Priority Support</li>
+                            </ul>
+                        </div>
+                    </label>
+                    <label class="pricing-card">
+                        <input type="radio" name="plan" value="enterprise">
+                        <div class="card-content">
+                            <h3 class="plan-name">Enterprise</h3>
+                            <p class="plan-price">$99<span>/month</span></p>
+                            <ul class="plan-features">
+                                <li>Unlimited Projects</li>
+                                <li>200GB Storage</li>
+                                <li>24/7 Support</li>
+                            </ul>
+                        </div>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Additional Options -->
+            <section class="form-section">
+                <h2 class="section-title">Additional Options</h2>
+                <div class="checklist">
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="backup" value="backup">
+                        <span class="checkbox-label">
+                            <span class="option-name">Automated Backup</span>
+                            <span class="option-price">+$10/month</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="analytics" value="analytics">
+                        <span class="checkbox-label">
+                            <span class="option-name">Advanced Analytics</span>
+                            <span class="option-price">+$15/month</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="ssl" value="ssl">
+                        <span class="checkbox-label">
+                            <span class="option-name">SSL Certificate</span>
+                            <span class="option-price">+$5/month</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="newsletter" value="newsletter">
+                        <span class="checkbox-label">
+                            <span class="option-name">Subscribe to Newsletter</span>
+                            <span class="option-price">Free</span>
+                        </span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Complete Checkout</button>
+        </div>
+    </div>
+</body>
+</html>
